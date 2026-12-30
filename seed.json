@@ -1,0 +1,221 @@
+{
+  "site": {
+    "brand": "LẶNG",
+    "heroEyebrow": "Atelier Classique · Kem Ivory 2026",
+    "heroTitle": "Vẻ đẹp quý phái trong từng đường cắt",
+    "heroSub": "Phom dáng cổ điển, chất liệu bền vững, đồng bộ trực tiếp từ hệ thống quản trị.",
+    "ctaPrimaryText": "Khám phá bộ sưu tập",
+    "ctaSecondaryText": "Về Lặng Studio",
+    "heroImg": ""
+  },
+  "presetColors": [
+    {
+      "name": "Kem Ivory",
+      "hex": "#f8f4ec"
+    },
+    {
+      "name": "Đỏ rượu Oxblood",
+      "hex": "#6b1822"
+    },
+    {
+      "name": "Nâu Espresso",
+      "hex": "#241916"
+    },
+    {
+      "name": "Vàng cổ",
+      "hex": "#b38b47"
+    },
+    {
+      "name": "Đen Obsidian",
+      "hex": "#1b1513"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "ten": "Áo blazer nhung Sương",
+      "gia": 2450000,
+      "ton": 8,
+      "daBan": 42,
+      "danhGia": 4.9,
+      "kieu": "ao",
+      "mau": "#6b1822",
+      "nhom": "g1",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    },
+    {
+      "id": 2,
+      "ten": "Đầm ren Hạ Vy",
+      "gia": 2890000,
+      "ton": 5,
+      "daBan": 31,
+      "danhGia": 4.8,
+      "kieu": "dam",
+      "mau": "#241916",
+      "nhom": "g1",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    },
+    {
+      "id": 3,
+      "ten": "Áo măng tô Đà Lạt",
+      "gia": 3600000,
+      "ton": 3,
+      "daBan": 54,
+      "danhGia": 5.0,
+      "kieu": "khoac",
+      "mau": "#8d682c",
+      "nhom": "g1",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    },
+    {
+      "id": 4,
+      "ten": "Chân váy bút chì Mây",
+      "gia": 1250000,
+      "ton": 12,
+      "daBan": 27,
+      "danhGia": 4.7,
+      "kieu": "vay",
+      "mau": "#3b231d",
+      "nhom": "g1",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    },
+    {
+      "id": 5,
+      "ten": "Áo sơ mi nơ cổ An",
+      "gia": 1150000,
+      "ton": 9,
+      "daBan": 63,
+      "danhGia": 4.9,
+      "kieu": "ao",
+      "mau": "#8f1f2d",
+      "nhom": "g1",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    },
+    {
+      "id": 6,
+      "ten": "Quần ống rộng Khói",
+      "gia": 1390000,
+      "ton": 6,
+      "daBan": 38,
+      "danhGia": 4.8,
+      "kieu": "quan",
+      "mau": "#241916",
+      "nhom": "g1",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    },
+    {
+      "id": 7,
+      "ten": "Đầm nhung Đêm Đông",
+      "gia": 14000000,
+      "ton": 3,
+      "daBan": 19,
+      "danhGia": 4.9,
+      "kieu": "dam",
+      "mau": "#1b1513",
+      "nhom": "g1",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    },
+    {
+      "id": 8,
+      "ten": "Áo khoác dạ Lam",
+      "gia": 2980000,
+      "ton": 0,
+      "daBan": 45,
+      "danhGia": 4.8,
+      "kieu": "khoac",
+      "mau": "#5c161e",
+      "nhom": "g1",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    },
+    {
+      "id": 9,
+      "ten": "Sơ mi linen Cát",
+      "gia": 890000,
+      "ton": 15,
+      "daBan": 81,
+      "danhGia": 4.9,
+      "kieu": "ao",
+      "mau": "#b38b47",
+      "nhom": "g2",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    },
+    {
+      "id": 10,
+      "ten": "Đầm linen Nắng",
+      "gia": 1490000,
+      "ton": 7,
+      "daBan": 52,
+      "danhGia": 4.8,
+      "kieu": "dam",
+      "mau": "#6b1822",
+      "nhom": "g2",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    },
+    {
+      "id": 11,
+      "ten": "Quần linen Gió",
+      "gia": 950000,
+      "ton": 11,
+      "daBan": 34,
+      "danhGia": 4.7,
+      "kieu": "quan",
+      "mau": "#3b231d",
+      "nhom": "g2",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    },
+    {
+      "id": 12,
+      "ten": "Chân váy linen Trà",
+      "gia": 850000,
+      "ton": 4,
+      "daBan": 29,
+      "danhGia": 4.8,
+      "kieu": "vay",
+      "mau": "#8d682c",
+      "nhom": "g2",
+      "anh": "",
+      "gallery": [],
+      "allowColor": true
+    }
+  ],
+  "vouchers": [
+    {
+      "code": "MOCLAN10",
+      "type": "percent",
+      "value": 10,
+      "min": 0,
+      "active": true
+    },
+    {
+      "code": "FREESHIP",
+      "type": "freeship",
+      "value": 0,
+      "min": 0,
+      "active": true
+    }
+  ],
+  "orders": [],
+  "messages": []
+}

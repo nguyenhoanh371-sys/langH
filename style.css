@@ -1,0 +1,20 @@
+:root{
+  --ivory:#efe8dc;--ivory-soft:#f6f1e7;--ivory-lace:#e6dccb;--bg:#efe8dc;--surface:#f6f1e7;
+  --espresso:#231916;--fg:#1c1513;--mute:#5b4f46;--line:#d4c4ab;--tint:#e5dccb;
+  --crimson:#5e141d;--crimson-bright:#7d1b27;--acc:#a88242;--gold:#825f28;--err:#9f1d2c;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Be Vietnam Pro',system-ui,sans-serif
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;color-scheme:light}
+body{margin:0;background:var(--ivory);color:var(--fg);font:300 14px/1.75 var(--sans);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1260px;margin:auto;padding-inline:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--espresso);padding:10px 22px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;color:var(--espresso);background:var(--ivory-soft);transition:.2s}
+.btn:hover{border-color:var(--crimson-bright);color:var(--crimson-bright)}
+.btn.solid{background:var(--espresso);border-color:var(--espresso);color:#f5ede0;font-weight:600}
+.btn.crimson{background:var(--crimson);border-color:var(--crimson-bright);color:#f5ede0}
+.btn.sm{padding:6px 12px;font-size:11px}
+.card{background:var(--ivory-soft);border:1px solid var(--line);padding:16px}
+.meta{font-size:12px;color:var(--mute)}
+.price{color:var(--crimson);font-weight:500;font-variant-numeric:tabular-nums}
